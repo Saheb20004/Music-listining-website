@@ -167,7 +167,7 @@ export default function SearchPage() {
             <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center mb-4">
               <Search size={28} className="text-white/20" />
             </div>
-            <p className="text-white/60 font-medium mb-1">No results for "{query}"</p>
+            <p className="text-white/60 font-medium mb-1">No results for &quot;{query}&quot;</p>
             <p className="text-white/30 text-sm">Try different keywords or check spelling</p>
           </div>
         )}
